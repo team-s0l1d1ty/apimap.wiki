@@ -25,3 +25,5 @@ Guide for Contribution / Developer
 ├── LICENSE
 └── README.md
 ```
+
+## Guide on Extending 
