@@ -1,5 +1,4 @@
 
-# Welcome to the apimap wiki!
 ░█████╗░██████╗░██╗███╗░░░███╗░█████╗░██████╗░
 ██╔══██╗██╔══██╗██║████╗░████║██╔══██╗██╔══██╗
 ███████║██████╔╝██║██╔████╔██║███████║██████╔╝
@@ -7,8 +6,8 @@
 ██║░░██║██║░░░░░██║██║░╚═╝░██║██║░░██║██║░░░░░
 ╚═╝░░╚═╝╚═╝░░░░░╚═╝╚═╝░░░░░╚═╝╚═╝░░╚═╝╚═╝░░░░░
 
-## Roadmap
-### Stage 1 [Envisioned Usage]
+# Roadmap
+## Stage 1 [Envisioned Usage]
 - [x] CLI 
    - [x] cli.py (able to parse dictionary to generate the CLI)
    - [x] handler.py (part 1 : able to parse dictionary to handle commands and subcommands)
@@ -23,11 +22,11 @@
    - [ ] response.py
    - [ ] handler.py
 
-### Stage 2 [Expanded Capabilities]
+## Stage 2 [Expanded Capabilities]
 - [ ] Generator
    - [ ] psm.py
 - [ ] Authentication
    - [ ] more authentication methods (TBA)
 
-### Stage 3 [QoL Improvements]
+## Stage 3 [QoL Improvements]
 - [ ] TBA
