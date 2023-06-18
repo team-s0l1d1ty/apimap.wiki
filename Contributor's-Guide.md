@@ -11,14 +11,11 @@ Guide for Contribution / Developer
 │    ├── Generator
 |    |    ├── swg.py (stage 1)
 |    |    ├── psm.py (stage 2)
-|    |    ├── inv.py (stage 2)
-|    |    └── Authentication
-|    |    |    └── basic_login.py (stage 1)     
+|    |    └── auth.py (stage 1) 
 |    └── Request        
 |         ├── request.py  (stage 1)
 |         ├── response.py (stage 1)    
-|         └── Authentication
-|              └── auth.py (stage 1)   
+|         └── auth.py (stage 1)
 ├── Templates
 |    └── skeleton_template.yaml
 ├── LICENSE
@@ -39,6 +36,8 @@ APIMAP is built with modularity and maintainability in mind. Therefore to add on
 
 Below is a sample command with nested subcommand
 ```
+commands = {...
+            ...
 'cmd': {
         'help': 'help to cmd',
         'subcommands': {
