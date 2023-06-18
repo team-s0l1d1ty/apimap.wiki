@@ -1,4 +1,3 @@
-# Usage
-## Commands
+# Commands
 
-## Template Writing
+# Template Writing
