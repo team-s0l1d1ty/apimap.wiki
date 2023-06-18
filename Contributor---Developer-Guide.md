@@ -1,4 +1,4 @@
-# Contributor / Developer Guide
+# Contributor Guide
 Guide for Contribution / Developer
 
 ## Folder Structure
