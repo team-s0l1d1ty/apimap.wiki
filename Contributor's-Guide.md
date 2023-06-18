@@ -1,7 +1,6 @@
-# Contributor's Guide
 Guide for Contribution / Developer
 
-## Folder Structure
+# Folder Structure
 ```
 .
 ├── apimap.py
@@ -26,16 +25,16 @@ Guide for Contribution / Developer
 └── README.md
 ```
 
-## Guide on Expanding Functions
+# Guide on Expanding Functions
 APIMAP is built with modularity and maintainability in mind. Therefore to add on functionality is as easy as 
    1. adding your own function file
    2. adding to `cli.py`
    3. adding to `handler.py` 
 
-### Adding your own `function.py`
+## 1. Adding your own `function.py`
 - Just add a function file where you see fit.
 
-### Adding to `./CLI/cli.py`
+## 2. Adding to `./CLI/cli.py`
 - Add the command/subcommand to the python dictionary `commands={...}`
 
 Below is a sample command with nested subcommand
@@ -76,7 +75,7 @@ Below is a sample command with nested subcommand
     }
 ```
 
-### Adding to `./CLI/handler.py`
+## 3. Adding to `./CLI/handler.py`
 1. Import the `function.py`
 2. Define a new handle function 
 
