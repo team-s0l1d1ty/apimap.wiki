@@ -12,7 +12,7 @@ Guide for Contribution / Developer
 |    |    ├── swg.py (stage 1)
 |    |    ├── psm.py (stage 2)
 |    |    ├── inv.py (stage 1)
-|    |    ├── swg.py (stage 1)
+|    |    ├── test.py (stage 1)
 |    |    └── auth.py (stage 1) 
 |    └── Request        
 |         ├── request.py  (stage 1)
