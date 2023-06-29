@@ -49,7 +49,61 @@ requests:
     method: GET
 ```
 
+## Sending GET requests with response checks
+```
+requests:
+  - url: https://github.com
+    method: GET
+    response_checks:
+      - status_code: 200
+      - headers:
+          - name: Content-Type
+            value: text/html
+      - text:
+          - pattern: random strings
+          - pattern: GitHub
+
+  - url: https://google.com
+    method: GET
+    response_checks:
+      - status_code: 200
+      - headers:
+          - name: Content-Type
+            value: text/html
+      - text:
+          - pattern: Google
+          - pattern: Search
+```
+
 ## Sending Proxied requests
 ```
-Work in Progress
+requests:
+  - url: https://github.com
+    method: GET
+    proxies:
+      http: http://your-proxy-address:your-proxy-port
+      https: http://your-proxy-address:your-proxy-port
+    response_checks:
+      - status_code: 200
+      - headers:
+          - name: Content-Type
+            value: text/html
+      - text:
+          - pattern: random strings
+          - pattern: GitHub
+
+  - url: https://google.com
+    method: GET
+    proxies:
+      http: http://your-proxy-address:your-proxy-port
+      https: http://your-proxy-address:your-proxy-port
+    response_checks:
+      - status_code: 200
+      - headers:
+          - name: Content-Type
+            value: text/html
+      - text:
+          - pattern: Google
+          - pattern: Search
+
 ```
