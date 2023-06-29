@@ -80,9 +80,10 @@ requests:
 requests:
   - url: https://github.com
     method: GET
+    verify: false
     proxies:
-      http: http://your-proxy-address:your-proxy-port
-      https: http://your-proxy-address:your-proxy-port
+      http: http://proxy_url_or_ip:8080
+      https: http://proxy_url_or_ip:8080
     response_checks:
       - status_code: 200
       - headers:
@@ -94,9 +95,10 @@ requests:
 
   - url: https://google.com
     method: GET
+    verify: false
     proxies:
-      http: http://your-proxy-address:your-proxy-port
-      https: http://your-proxy-address:your-proxy-port
+      http: http://proxy_url_or_ip:8080
+      https: http://proxy_url_or_ip:8080
     response_checks:
       - status_code: 200
       - headers:
@@ -105,5 +107,4 @@ requests:
       - text:
           - pattern: Google
           - pattern: Search
-
 ```
