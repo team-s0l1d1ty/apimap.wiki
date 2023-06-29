@@ -22,8 +22,8 @@
 - [ ] Authentication
    - [ ] auth.py (sends authentication requests)
 - [ ] Request 
-   - [ ] request.py (currently able to send response based on yaml, but have not done anything on response handling)
-   - [ ] response.py (? handle response ?)
+   - [x] request.py (part 1: able to send requests based on yaml)
+   - [x] request.py (part 2: able to check response status **code**, **header** and **text**)
    - [ ] auth.py (part 1 : send authentication requests)
    - [ ] auth.py (part 2 : extract token or cookie based on option chosen)
 
