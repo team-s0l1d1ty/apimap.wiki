@@ -37,7 +37,8 @@ python apimap.py gen swg inv {path to specs}
 ``` 
 
 # Template Writing
-Template conforms to all the parameters used in `Requests` library. Shown below are simple `GET` requests.
+Template conforms to all the parameters used in `requests.request()`. Shown below are sample `GET` requests.
+On top of that we have also handled `allow_redirects`, `proxies` and `verify`.
 
 ## Sending GET requests
 ```
@@ -48,6 +49,26 @@ requests:
   - url: https://google.com
     method: GET
 ```
+
+## Sending Proxied requests
+```
+requests:
+  - url: https://github.com
+    method: GET
+    verify: false
+    proxies:
+      http: http://proxy_url_or_ip:8080
+      https: http://proxy_url_or_ip:8080
+
+  - url: https://google.com
+    method: GET
+    verify: false
+    proxies:
+      http: http://proxy_url_or_ip:8080
+      https: http://proxy_url_or_ip:8080
+```
+
+Shown below are sample `GET` requests with response checks. Currently, we are able to check for `status_code`, `headers` and `text`. 
 
 ## Sending GET requests with response checks
 ```
@@ -65,40 +86,6 @@ requests:
 
   - url: https://google.com
     method: GET
-    response_checks:
-      - status_code: 200
-      - headers:
-          - name: Content-Type
-            value: text/html
-      - text:
-          - pattern: Google
-          - pattern: Search
-```
-
-## Sending Proxied requests
-```
-requests:
-  - url: https://github.com
-    method: GET
-    verify: false
-    proxies:
-      http: http://proxy_url_or_ip:8080
-      https: http://proxy_url_or_ip:8080
-    response_checks:
-      - status_code: 200
-      - headers:
-          - name: Content-Type
-            value: text/html
-      - text:
-          - pattern: random strings
-          - pattern: GitHub
-
-  - url: https://google.com
-    method: GET
-    verify: false
-    proxies:
-      http: http://proxy_url_or_ip:8080
-      https: http://proxy_url_or_ip:8080
     response_checks:
       - status_code: 200
       - headers:
