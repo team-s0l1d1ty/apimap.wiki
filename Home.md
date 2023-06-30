@@ -24,6 +24,8 @@
 - [ ] Request 
    - [x] request.py (part 1: able to send requests based on yaml)
    - [x] request.py (part 2: able to check response status **code**, **header** and **text**)
+   - [x] request.py (part 3: checks are passed out in json format and output in /Reports folder)
+   - [x] request.py (part 4: reports.json can be viewed with apimap_data.html in /Reports folder)
    - [ ] auth.py (part 1 : send authentication requests)
    - [ ] auth.py (part 2 : extract token or cookie based on option chosen)
 
