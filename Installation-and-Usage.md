@@ -100,3 +100,30 @@ requests:
 
 ## Sending GET POST PUT DELETE PATCH
 Check out [basicReq.yaml](https://github.com/team-s0l1d1ty/apimap/blob/main/Sample_Templates/basicReq.yaml)
+
+# JSON Template Work Around
+There is currently no plans to use JSON templates, but there might be in the future.
+
+In the event that the environment that APIMAP is running in requires as little dependencies as possible and `PyYaml` cannot be installed, a JSON workaround has been included. The functions responsible are as follows. We have already added the relevant code. All that is needed to be done is to remove `yaml` from the import, un-comment the JSON related code and comment the YAML related code (see below). 
+
+```
+def send_requests(path):
+    if os.path.isfile(path):
+        return send_request(path)
+    elif os.path.isdir(path):
+        responses = []
+        for filename in os.listdir(path):
+            # if filename.endswith('.json')
+            if filename.endswith('.yaml') or filename.endswith('.yml'):
+                template_path = os.path.join(path, filename)
+                response = send_request(template_path)
+                responses.extend(response)
+        return responses
+
+def send_request(template_path):
+    with open(template_path) as template_file:
+        template = yaml.safe_load(template_file)
+        # template = json.load(template_file)
+```
+
+  
