@@ -4,30 +4,10 @@ Install Dependencies
 pip install pyyaml requests argparse
 ```
 
-# Envisioned Usage
+# Usage
 ## To Execute Test
-Step 1 : generate YAML template 
-
-``` 
-python apimap.py gen swg bola {/path/to/openapi specs}
 ```
-
-Step 2 : generate authentication token
-
-```
-python apimap.py gen auth jwt 
-```
-
-Step 3 : generate jwt token based on auth yaml
-
-```
-python apimap.py req auth {path/to/auth.yaml} {dest/path/auth_token}
-```
-
-Step 4 : Executing the test 
-
-```
-python apimap.py req {path to req testing template} {path to auth_token} {output folder}
+python apimap.py req {path to req testing template} 
 ```
 
 ## To get an Inventory based on openAPI specs or postman collection
