@@ -7,13 +7,15 @@ pip install pyyaml requests argparse
 # Usage
 ## To Execute Test
 ```
-python apimap.py req {path to req testing template} 
+python apimap.py req {path to testing template file/folder} 
 ```
 
 ## To get an Inventory based on openAPI specs or postman collection
 ```
 # for swagger doc
-python apimap.py gen swg inv {path to specs}
+python apimap.py gen inv swg {path to file/folder specs}
+# for Postman collection
+python apimap.py gen inv psm {path to file/folder collection}
 ``` 
 
 # Template Writing
