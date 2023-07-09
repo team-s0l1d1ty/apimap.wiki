@@ -13,9 +13,9 @@ python apimap.py req {path to testing template file/folder}
 ## To get an Inventory based on openAPI specs or postman collection
 ```
 # for swagger doc
-python apimap.py gen inv swg {path to file/folder specs}
+python apimap.py inv swg {path to file/folder specs}
 # for Postman collection
-python apimap.py gen inv psm {path to file/folder collection}
+python apimap.py inv psm {path to file/folder collection}
 ``` 
 
 # Template Writing
