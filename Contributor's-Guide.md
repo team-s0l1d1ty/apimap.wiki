@@ -9,17 +9,22 @@ Guide for Contribution / Developer
 │    └── handler.py (handles the argument parsed from cli)
 ├── Controller            
 │    ├── Generator
-|    |    ├── swg.py (stage 1)
-|    |    ├── psm.py (stage 2)
-|    |    ├── inv.py (stage 1)
-|    |    ├── test.py (stage 1)
-|    |    └── auth.py (stage 1) 
+|    |    └── swg.py (In Progress)
+|    ├── Inventory
+|    |    ├── psm210.py (extracts and counts endpoints and methods from postman collection v2.1.0)
+|    |    └── swg301.py (extracts and counts endpoints and methods from openAPI specification v3.0.1)
 |    └── Request        
-|         ├── request.py  (stage 1)
-|         ├── response.py (stage 1)    
-|         └── auth.py (stage 1)
-├── Templates
-|    └── skeleton_template.yaml
+|         └── request.py  (sends request based on template, checks response and output into JSON)
+├── Output
+│    └── Pages
+|         ├── script (contain javascript scripts for HTML files)
+|         ├── index.html (main html file)
+|         ├── results.html (html file to display request.py output)
+|         └── inventory.html(html file to display psm210.py and swg301.pt output)
+├── Sample_Templates
+|    ├── crAPI_Sample (contains yaml sample for crAPI challenges)
+|    └── basicReq.yaml (basic yaml to demonstrate the different types of request)
+|
 ├── LICENSE
 └── README.md
 ```
