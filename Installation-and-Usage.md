@@ -9,6 +9,7 @@ pip install pyyaml requests argparse
 ```
 python apimap.py req {path to testing template file/folder} 
 ```
+<img src="https://github.com/team-s0l1d1ty/apimap/assets/88809233/d8f3f896-c35a-4bfd-bca4-45cf050d3bc4" width="800">
 
 ## To get an Inventory based on openAPI specs or postman collection
 ```
@@ -17,6 +18,8 @@ python apimap.py inv swg {path to file/folder specs}
 # for Postman collection
 python apimap.py inv psm {path to file/folder collection}
 ``` 
+<img src="https://github.com/team-s0l1d1ty/apimap/assets/88809233/c7f6e2c2-5896-498e-abfd-a64b66b6e262" width="800">
+
 
 # Template Writing
 Template conforms to all the parameters used in `requests.request()`. Shown below are sample `GET` requests.
